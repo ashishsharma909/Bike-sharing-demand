@@ -1,0 +1,20 @@
+# Converting to Jupyter Notebook
+
+To convert this Python file to a Jupyter notebook:
+
+1. Option 1 - Manual:
+   - Open Jupyter Notebook
+   - Create new notebook
+   - Copy sections from bike_demand_workflow.py into separate cells
+   - Mark sections starting with # =============== as new cells
+
+2. Option 2 - Using jupytext:
+   - Install: pip install jupytext
+   - Convert: jupytext --to notebook bike_demand_workflow.py
+
+3. Option 3 - Copy-paste:
+   - Create new notebook
+   - Copy code blocks between comment sections into cells
+   - Add markdown cells for documentation
+
+The code is organized in logical sections that can be easily separated into notebook cells.
